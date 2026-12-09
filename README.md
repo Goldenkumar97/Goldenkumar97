@@ -1,4 +1,10 @@
+<p align="center">
+  <img width="100%" alt="Golden Kumar - Full Stack Java Developer" src="./GitHub%20Baner%20Golden_Kumar.png" />
+</p>
 
+<p align="right">
+  <img src="https://komarev.com/ghpvc/?username=Goldenkumar97&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views" />
+</p>
 
 <h1 align="center">Hi 👋, I'm Golden Kumar</h1>
 <h3 align="center">Computer Science</h3>
